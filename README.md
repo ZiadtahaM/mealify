@@ -1,6 +1,6 @@
 # GourmetGo
 
-A high-performance responsive web application for professional culinary services. GourmetGo provides a digital storefront for menu curation, chef profiles, and high-fidelity food galleries.
+A responsive web application for professional culinary services. GourmetGo provides a digital storefront for menu curation, chef profiles, and high-fidelity food galleries.
 
 ## Business Value
 
@@ -31,4 +31,4 @@ GourmetGo is built using lightweight, performance-optimized frontend technologie
 
 ---
 
-Production-ready digital presence for professional culinary businesses.
+Digital presence for professional culinary businesses.
